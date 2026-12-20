@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Apex Racing</title>
-<meta name="apex-build" content="7bf40825b6">
+<meta name="apex-build" content="5426328dc4">
 <meta name="description" content="Apex Racing: juegos de carreras en el navegador. Fórmula 1, rally, drift y rallycross.">
 <script>
 // Si hay una versión publicada más nueva que la guardada en caché, recarga sola.
 (function () {
   if (!/^https?:$/.test(location.protocol) || !window.fetch) return;
-  var cur = '7bf40825b6';
+  var cur = '5426328dc4';
   fetch('version.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (v) {
     if (!v || !v.build || v.build === cur) return;
     var key = 'apex-reload-' + v.build;
@@ -53,6 +53,7 @@ main { flex: 1; display: grid; grid-template-columns: repeat(auto-fit, minmax(33
 .rally { --accent: #ffb000; --on: #111; }
 .drift { --accent: #2fd4ff; --on: #05141a; }
 .rx { --accent: #8ee03a; --on: #0d1a05; }
+footer a { color: inherit; }
 footer { padding: 0 48px 28px; font-size: 12px; color: var(--mute); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 @media (max-width: 860px) { main { grid-template-columns: 1fr; padding: 20px 16px 30px; } header, footer { padding-left: 16px; padding-right: 16px; } .game { min-height: 420px; padding: 24px; } }
 </style>
@@ -135,6 +136,6 @@ footer { padding: 0 48px 28px; font-size: 12px; color: var(--mute); display: fle
     <span class="play">Jugar Rallycross</span>
   </a>
 </main>
-<footer><span>Funciona en Chrome, Edge y Firefox con teclado o mando. Cada juego guarda su progreso por separado.</span><span>Apex Racing</span></footer>
+<footer><span>Funciona en Chrome, Edge y Firefox con teclado o mando. Cada juego guarda su progreso por separado.</span><span>Apex Racing · Créditos de modelos y materiales: <a href="f1/CREDITS.md">F1</a> · <a href="rally/CREDITS.md">Rally</a></span></footer>
 </body>
 </html>
