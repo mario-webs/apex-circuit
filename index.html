@@ -5,13 +5,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Apex Racing</title>
-<meta name="apex-build" content="97fb5fd018">
+<meta name="apex-build" content="f44936db1d">
 <meta name="description" content="Apex Racing: juegos de carreras en el navegador. Fórmula 1, rally, drift y rallycross.">
 <script>
 // Si hay una versión publicada más nueva que la guardada en caché, recarga sola.
 (function () {
   if (!/^https?:$/.test(location.protocol) || !window.fetch) return;
-  var cur = '97fb5fd018';
+  var cur = 'f44936db1d';
   fetch('version.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (v) {
     if (!v || !v.build || v.build === cur) return;
     var key = 'apex-reload-' + v.build;
@@ -54,6 +54,7 @@ main { flex: 1; display: grid; grid-template-columns: repeat(auto-fit, minmax(33
 .rally { --accent: #ffb000; --on: #111; }
 .drift { --accent: #2fd4ff; --on: #05141a; }
 .rx { --accent: #8ee03a; --on: #0d1a05; }
+.rx .title { font-size: clamp(44px, 4vw, 60px); }
 footer a { color: inherit; }
 footer { padding: 0 48px 28px; font-size: 12px; color: var(--mute); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 @media (max-width: 860px) { main { grid-template-columns: 1fr; padding: 20px 16px 30px; } header, footer { padding-left: 16px; padding-right: 16px; } .game { min-height: 420px; padding: 24px; } }
