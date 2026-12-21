@@ -5,13 +5,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Apex Racing</title>
-<meta name="apex-build" content="ea6c49b3f2">
+<meta name="apex-build" content="5dd3e92916">
 <meta name="description" content="Apex Racing: juegos de carreras en el navegador. Fórmula 1, rally, drift y rallycross.">
 <script>
 // Si hay una versión publicada más nueva que la guardada en caché, recarga sola.
 (function () {
   if (!/^https?:$/.test(location.protocol) || !window.fetch) return;
-  var cur = 'ea6c49b3f2';
+  var cur = '5dd3e92916';
   fetch('version.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (v) {
     if (!v || !v.build || v.build === cur) return;
     var key = 'apex-reload-' + v.build;
@@ -139,6 +139,6 @@ footer { padding: 0 48px 28px; font-size: 12px; color: var(--mute); display: fle
   </a>
 </main>
 <footer><span>Funciona en Chrome, Edge y Firefox con teclado o mando. Cada juego guarda su progreso por separado.</span><span>Apex Racing · Créditos de modelos y materiales: <a href="f1/CREDITS.md">F1</a> · <a href="rally/CREDITS.md">Rally</a></span><span>© 2026 mario-webs. Todos los derechos reservados. <a href="LICENSE.txt">Aviso de derechos</a></span></footer>
-<script>(()=>{const s=["mario-webs.github.io"],n="https://mario-webs.github.io/apex-circuit/";function a(){if(!/^https?:$/.test(location.protocol))return!0;const e=location.hostname.toLowerCase();if(!e.includes(".")||/\.(local|lan|home|localhost)$/.test(e)||/^(127|10|192\.168|169\.254|172\.(1[6-9]|2\d|3[01])|100\.(6[4-9]|[7-9]\d|1[01]\d|12[0-7]))(\.\d{1,3}){1,3}$/.test(e))return!0;let t=!1;if(self!==top)try{t=!top.location.href}catch{t=!0}return!t&&s.includes(e)}const l=`<div id="apex-seal" style="position:fixed;inset:0;z-index:2147483647;display:grid;place-content:center;gap:18px;text-align:center;padding:24px;background:#060708;color:#f3f2ef;font:18px/1.5 'Saira SemiCondensed','Segoe UI',Arial,sans-serif"><b style="font-size:30px">Esta no es la web oficial de Apex Racing</b><span>El juego es gratis y se juega aqu\xED:</span><a href="${n}" target="_top" style="color:#ff5a50">${n}</a></div>`;let o=!1;function i(){document.title="Apex Racing";const e=()=>{!document.getElementById("apex-seal")&&document.body&&(document.body.innerHTML=l)};if(e(),!o){o=!0;try{new MutationObserver(e).observe(document.documentElement,{childList:!0,subtree:!0})}catch{}setInterval(e,800)}}window.__denyApex=i;window.__seal=a;if(!a())throw i(),new Error("Apex Racing: web no autorizada");})();</script>
+<script>(()=>{const s=["mario-webs.github.io","apex-circuit.gwteam.es"],n="https://mario-webs.github.io/apex-circuit/";function a(){if(!/^https?:$/.test(location.protocol))return!0;const e=location.hostname.toLowerCase();if(!e.includes(".")||/\.(local|lan|home|localhost)$/.test(e)||/^(127|10|192\.168|169\.254|172\.(1[6-9]|2\d|3[01])|100\.(6[4-9]|[7-9]\d|1[01]\d|12[0-7]))(\.\d{1,3}){1,3}$/.test(e))return!0;let t=!1;if(self!==top)try{t=!top.location.href}catch{t=!0}return!t&&s.includes(e)}const c=`<div id="apex-seal" style="position:fixed;inset:0;z-index:2147483647;display:grid;place-content:center;gap:18px;text-align:center;padding:24px;background:#060708;color:#f3f2ef;font:18px/1.5 'Saira SemiCondensed','Segoe UI',Arial,sans-serif"><b style="font-size:30px">Esta no es la web oficial de Apex Racing</b><span>El juego es gratis y se juega aqu\xED:</span><a href="${n}" target="_top" style="color:#ff5a50">${n}</a></div>`;let o=!1;function i(){document.title="Apex Racing";const e=()=>{!document.getElementById("apex-seal")&&document.body&&(document.body.innerHTML=c)};if(e(),!o){o=!0;try{new MutationObserver(e).observe(document.documentElement,{childList:!0,subtree:!0})}catch{}setInterval(e,800)}}window.__denyApex=i;window.__seal=a;if(!a())throw i(),new Error("Apex Racing: web no autorizada");})();</script>
 </body>
 </html>
